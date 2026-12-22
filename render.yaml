@@ -1,0 +1,26 @@
+# Render Blueprint — 100% Free Tier (No Credit Card Required)
+# Deploys the hardened Afaq Wisp Gateway (apps/gateway) with automatic TLS (wss://).
+# Pair with Vercel Free (apps/web) and Neon PostgreSQL Free (DATABASE_URL).
+services:
+  - type: web
+    name: afaq-wisp-gateway
+    runtime: node
+    plan: free
+    healthCheckPath: /health
+    buildCommand: corepack enable && corepack prepare pnpm@10.28.2 --activate && pnpm install --frozen-lockfile && pnpm --filter @afaq/shared build && pnpm --filter @afaq/gateway build
+    startCommand: pnpm --filter @afaq/gateway start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GATEWAY_HOST
+        value: 0.0.0.0
+      - key: LOG_LEVEL
+        value: info
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: WISP_TICKET_SECRET
+        sync: false
+      - key: GATEWAY_INTERNAL_KEY
+        sync: false
+      - key: BLOCKED_DOMAINS
+        value: ""

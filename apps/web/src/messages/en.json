@@ -1,0 +1,531 @@
+{
+  "metadata": {
+    "title": "Afaq — Integrated Web Proxy Browser Platform",
+    "description": "An independent, security-first, bilingual Web Proxy Browser workspace built with a modular open-source architecture."
+  },
+  "brand": {
+    "name": "Afaq",
+    "latin": "أفق",
+    "tagline": "Open-Source Secure Browsing Workspace"
+  },
+  "header": {
+    "phaseBadge": "Phase 7 · Admin Dashboard",
+    "browserLink": "Browser",
+    "settingsLink": "Settings",
+    "adminLink": "Admin",
+    "accountLink": "Account",
+    "switchLanguage": "Switch to Arabic",
+    "languageLabel": "العربية",
+    "themeLabel": "Select appearance theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System"
+  },
+  "auth": {
+    "backHome": "Back to Home",
+    "securityBadge": "Protected Sessions · HttpOnly + RBAC",
+    "signInHeading": "Sign in to Afaq",
+    "signUpHeading": "Create your account",
+    "sessionHeading": "Active Session",
+    "subtitle": "Authentication is required to prevent open-proxy abuse and enforce per-user quotas.",
+    "loadingSession": "Checking session...",
+    "modeLabel": "Authentication mode",
+    "roleLabel": "Role",
+    "openBrowser": "Open Browser",
+    "openAdmin": "Admin Dashboard",
+    "signOut": "Sign out",
+    "submitting": "Processing...",
+    "submitSignIn": "Sign in",
+    "submitSignUp": "Create account",
+    "passwordHint": "5-digit numeric code (e.g. 55001) or longer password — hashed securely and never logged.",
+    "tabs": {
+      "signIn": "Sign in",
+      "signUp": "Register"
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "5-Digit Username or Email",
+      "password": "Password"
+    },
+    "placeholders": {
+      "name": "Alex Rivera",
+      "email": "10001",
+      "password": "•••••"
+    },
+    "status": {
+      "signedIn": "Signed in successfully.",
+      "signedUp": "Account created and session started.",
+      "signedOut": "Signed out cleanly."
+    },
+    "errors": {
+      "invalidIdentifier": "Please enter a 5-digit username (e.g. 10001) or a valid email address.",
+      "passwordTooShort": "Password must be at least 5 digits or characters long.",
+      "captchaRequired": "Please complete the security verification first.",
+      "invalidCredentials": "Invalid username or password.",
+      "rateLimited": "Too many attempts. Please wait before trying again.",
+      "generic": "Unable to complete request. Please check your details and retry."
+    }
+  },
+  "hero": {
+    "eyebrow": "Independent Security-First Foundation",
+    "title": "A web proxy browser engineered for security, speed, and learning.",
+    "subtitle": "The modular monorepo and independent design system are ready with full Arabic (RTL) and English (LTR) support, locally bundled fonts compatible with COOP/COEP isolation, and a hardened gateway ready for the next phases.",
+    "metrics": {
+      "architectureLabel": "Architecture",
+      "architectureValue": "pnpm Monorepo · 4 Packages",
+      "fontsLabel": "Fonts & Assets",
+      "fontsValue": "100% Local · COEP Ready",
+      "licenseLabel": "Open License",
+      "licenseValue": "GNU AGPL-3.0"
+    }
+  },
+  "explorer": {
+    "heading": "Platform Module Roadmap",
+    "subheading": "Each module is built and verified through an automated gate before proceeding to the next phase.",
+    "searchPlaceholder": "Filter platform modules...",
+    "searchLabel": "Filter modules by name or description",
+    "emptyState": "No modules match your current search filter.",
+    "resetFilter": "Reset filters",
+    "filters": {
+      "all": "All",
+      "core": "Core",
+      "connectivity": "Transfer",
+      "learning": "Learning",
+      "security": "Security & Admin"
+    },
+    "phasePrefix": "Phase",
+    "statusPlanned": "Scoped & Ready",
+    "statusActive": "Active & Verified",
+    "statusV2": "Planned for v2"
+  },
+  "modules": {
+    "browser": {
+      "title": "Smart Proxy Browser",
+      "description": "Smart omnibox, switchable search engines, isolated tabs, local IndexedDB bookmarks, session restore, and Scramjet v2 downloads."
+    },
+    "quickAccess": {
+      "title": "Quick Access",
+      "description": "Curated access to YouTube, TikTok, and educational portals plus full custom shortcut CRUD with zero text overflow."
+    },
+    "fileTransfer": {
+      "title": "Cross-Device File Transfer",
+      "description": "Encrypted peer-to-peer WebRTC DataChannel transfer with temporary codes, QR scan, optional PIN, size caps, and instant revocation."
+    },
+    "qureoAssistant": {
+      "title": "QUREO Educational Assistant",
+      "description": "Integrated split-view coding companion for code explanations, local & AI bug detection, and progressive 3-level educational hints."
+    },
+    "settings": {
+      "title": "Settings & Privacy",
+      "description": "Default search engine, tab restoration controls, genuine cache and storage wiping, appearance themes, and instant language switch."
+    },
+    "adminDashboard": {
+      "title": "Admin Dashboard",
+      "description": "RBAC user management, live gateway performance telemetry, privacy-preserving aggregate stats, error monitoring, and dynamic quotas."
+    }
+  },
+  "standards": {
+    "heading": "Active Phase 0 Engineering Guarantees",
+    "items": {
+      "coep": {
+        "title": "Cross-Origin Isolation & Local Fonts",
+        "description": "COOP/COEP headers are active and every font and icon is self-hosted locally to ensure SharedArrayBuffer and WebAssembly readiness."
+      },
+      "zeroPii": {
+        "title": "Zero-PII Structured Logging",
+        "description": "The apps/gateway service enforces Pino redaction stripping passwords, tokens, cookies, and target URLs automatically."
+      },
+      "failClosed": {
+        "title": "Fail-Closed WebSocket Surface",
+        "description": "The gateway rejects disallowed origins and unknown WebSocket upgrade paths by default ahead of Phase 2 Wisp integration."
+      },
+      "bilingual": {
+        "title": "Overflow-Free Bilingual UI",
+        "description": "Native RTL/LTR directionality with bounded card layouts verified automatically via Playwright across mobile and desktop."
+      }
+    }
+  },
+  "browser": {
+    "newTab": "New Tab",
+    "tabsLabel": "Open tabs",
+    "closeTab": "Close tab",
+    "nav": {
+      "back": "Back",
+      "forward": "Forward",
+      "reload": "Reload",
+      "home": "Home",
+      "settings": "Settings",
+      "fullscreen": "Fullscreen"
+    },
+    "omnibox": {
+      "label": "Smart address and search bar",
+      "placeholder": "Enter a website URL or search query...",
+      "searchEngine": "Select search engine",
+      "go": "Go",
+      "blockedScheme": "Blocked unsafe URL scheme ({scheme}:) to protect your session."
+    },
+    "engine": {
+      "idle": "Ready to boot",
+      "registering_sw": "Registering Service Worker...",
+      "authenticating": "Verifying session...",
+      "loading_engine": "Loading Scramjet WASM...",
+      "ready": "Connected",
+      "authRequired": "Sign in to enable proxy",
+      "retry": "Retry",
+      "transportLabel": "Proxy transport"
+    },
+    "newTabPage": {
+      "badge": "Scramjet v2 · In-Browser Encrypted TLS",
+      "heading": "Browse securely with Afaq",
+      "subtitle": "Enter a URL or search query above. Tabs and bookmarks stay strictly inside your local IndexedDB.",
+      "signInTitle": "Authentication required for proxy access",
+      "signInDescription": "To prevent open-proxy abuse, sign in to obtain a short-lived signed Wisp connection ticket.",
+      "signInCta": "Go to Sign In",
+      "savedBookmarks": "Locally Saved Bookmarks",
+      "limitationsTitle": "Engine Capabilities & Limits",
+      "limitationsBody": "Downloads stream through the Service Worker with a configurable memory cap. DRM-protected streams (Widevine EME) are not supported inside web proxies, and some platforms may challenge datacenter IPs."
+    },
+    "bookmarks": {
+      "title": "Bookmarks",
+      "close": "Close bookmarks",
+      "addStar": "Bookmark this page",
+      "removeStar": "Remove bookmark",
+      "addHeading": "Add Bookmark",
+      "editHeading": "Edit Bookmark",
+      "useCurrentTab": "Use current tab",
+      "titlePlaceholder": "Page title",
+      "folderLabel": "Folder",
+      "defaultFolder": "General",
+      "allFolders": "All",
+      "add": "Add",
+      "update": "Save",
+      "cancelEdit": "Cancel edit",
+      "newFolderPlaceholder": "New folder name...",
+      "createFolder": "Create folder",
+      "renameFolder": "Rename folder",
+      "deleteFolder": "Delete folder",
+      "searchPlaceholder": "Search bookmarks...",
+      "export": "Export JSON",
+      "import": "Import JSON",
+      "saved": "Bookmark saved locally.",
+      "exported": "Bookmarks exported cleanly.",
+      "imported": "Imported {count} bookmarks.",
+      "importError": "Invalid JSON file or unsafe bookmark URL detected.",
+      "unsafeUrl": "Only safe http:// or https:// URLs are allowed.",
+      "edit": "Edit",
+      "delete": "Delete",
+      "empty": "No bookmarks saved yet."
+    },
+    "downloads": {
+      "title": "Downloads",
+      "close": "Close downloads",
+      "clear": "Clear download history",
+      "capabilitiesHeading": "Safe Download Limits",
+      "capabilitiesNote": "Files stream via Service Worker up to {maxMb} MB with sanitized filenames. DRM-protected media cannot be downloaded.",
+      "empty": "No files downloaded yet.",
+      "status": {
+        "completed": "Completed",
+        "blockedSize": "Size Limit",
+        "failed": "Failed"
+      }
+    }
+  },
+  "quickAccess": {
+    "heading": "Quick Access",
+    "searchLabel": "New tab search",
+    "searchPlaceholder": "Search with {engine} or enter a URL...",
+    "searchSubmit": "Search",
+    "manage": "Manage & Reorder",
+    "doneManaging": "Done",
+    "addShortcut": "Add Shortcut",
+    "resetDefaults": "Reset Defaults",
+    "categoriesLabel": "Quick access categories",
+    "categories": {
+      "all": "All",
+      "media": "Media",
+      "education": "Educational",
+      "custom": "Custom"
+    },
+    "addShortcutTitle": "Add Custom Shortcut",
+    "editShortcutTitle": "Edit Shortcut",
+    "fields": {
+      "title": "Name",
+      "subtitle": "Short description",
+      "url": "URL",
+      "category": "Category"
+    },
+    "placeholders": {
+      "title": "Study Portal",
+      "subtitle": "Daily lessons & references"
+    },
+    "createShortcut": "Save Shortcut",
+    "saveChanges": "Update Shortcut",
+    "cancel": "Cancel",
+    "moveEarlier": "Move earlier",
+    "moveLater": "Move later",
+    "edit": "Edit",
+    "delete": "Delete",
+    "titleRequired": "Please enter a shortcut name.",
+    "unsafeUrl": "Only safe http:// or https:// URLs are allowed.",
+    "empty": "No shortcuts in this category yet."
+  },
+  "settings": {
+    "backToBrowser": "Back to Browser",
+    "title": "Settings & Privacy",
+    "subtitle": "All preferences are stored locally on your device and immediately change real browser behavior.",
+    "saved": "Saved",
+    "search": {
+      "heading": "Default Search Engine & Sessions",
+      "restoreTabsLabel": "Restore open tabs on launch",
+      "restoreTabsDesc": "When disabled, saved session tabs are cleared and the browser always starts with a clean new tab.",
+      "clearOnExitLabel": "Clear tabs automatically on page exit",
+      "clearOnExitDesc": "Removes open tab session history automatically when leaving or closing the page."
+    },
+    "privacy": {
+      "heading": "Privacy & Proxy Engine",
+      "blockTrackersLabel": "Block known trackers & analytics",
+      "blockTrackersDesc": "Intercepts and blocks known tracking domains inside Scramjet before requests leave your browser.",
+      "stripRefererLabel": "Strip Referer header",
+      "stripRefererDesc": "Removes the previous page URL from outgoing proxied requests to prevent cross-site tracking.",
+      "transportLabel": "Encrypted WASM Transport",
+      "transportDesc": "libcurl is recommended for full HTTP/2 compatibility; epoxy is a lightweight Rust alternative.",
+      "maxDownloadLabel": "Maximum Download Limit",
+      "maxDownloadDesc": "Protects tablet and browser memory from exhaustion when streaming downloads through the Service Worker."
+    },
+    "wipe": {
+      "heading": "Clear Browsing Data",
+      "description": "Genuinely wipes selected IndexedDB stores, CacheStorage entries, and Scramjet's proxy cookie database on this device.",
+      "targets": {
+        "cacheStorage": "CacheStorage Entries",
+        "proxyCookiesAndStorage": "Proxy Cookies & Storage (__scramjet_controller)",
+        "sessionTabs": "Open Tabs & Session Restore",
+        "bookmarks": "Bookmarks & Folders",
+        "downloads": "Downloads History",
+        "shortcuts": "Custom Quick Access Shortcuts",
+        "preferences": "Reset Preferences & Appearance"
+      },
+      "clearSelected": "Clear Selected Data",
+      "clearAll": "Full Instant Wipe",
+      "completedHeading": "Browsing data cleared",
+      "completedSummary": "Deleted {caches} CacheStorage caches and cleared {stores} IndexedDB stores."
+    },
+    "appearance": {
+      "heading": "Appearance, Language & Display",
+      "themeLabel": "Theme",
+      "themes": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System"
+      },
+      "accentLabel": "Accent Color",
+      "accents": {
+        "emerald": "Emerald",
+        "ocean": "Ocean",
+        "amber": "Amber",
+        "violet": "Violet"
+      },
+      "fontScaleLabel": "Font Size (Tablet-Friendly)",
+      "fontScales": {
+        "sm": "Small",
+        "md": "Medium",
+        "lg": "Large"
+      },
+      "densityAndLangLabel": "Touch Density & Language",
+      "densities": {
+        "comfortable": "Touch Comfortable",
+        "compact": "Compact"
+      },
+      "switchLanguage": "Switch to العربية"
+    }
+  },
+  "admin": {
+    "rbacBadge": "RBAC Protected · Admins Only",
+    "title": "Admin Dashboard",
+    "subtitle": "Manage users, inspect live gateway telemetry, monitor privacy-preserving usage aggregates, sanitize errors, and enforce live policies.",
+    "dismissNotice": "Dismiss notice",
+    "tabsLabel": "Admin dashboard sections",
+    "tabs": {
+      "users": "Users",
+      "performance": "Live Performance",
+      "usage": "Usage Stats",
+      "errors": "Errors",
+      "policies": "Limits & Policies",
+      "audit": "Audit Log"
+    },
+    "guard": {
+      "authRequiredTitle": "Authentication Required",
+      "authRequiredDescription": "Sign in with an administrator account to access the Admin Dashboard.",
+      "forbiddenTitle": "Access Denied (403)",
+      "forbiddenDescription": "This dashboard is restricted to administrator accounts. Access was blocked to protect platform security.",
+      "unconfiguredTitle": "Authentication Unconfigured",
+      "unconfiguredDescription": "Configure database and authentication environment variables before opening the Admin Dashboard.",
+      "signInCta": "Go to Sign In",
+      "backBrowserCta": "Back to Browser"
+    },
+    "users": {
+      "searchPlaceholder": "Search by 5-digit code, email, or name...",
+      "searchLabel": "Search users",
+      "roleFilterLabel": "Filter by role",
+      "statusFilterLabel": "Filter by status",
+      "refresh": "Refresh",
+      "loading": "Loading users...",
+      "empty": "No users match your current filter.",
+      "loadError": "Failed to load users list.",
+      "actionError": "Failed to execute admin action.",
+      "roles": {
+        "all": "All roles",
+        "user": "User",
+        "admin": "Admin"
+      },
+      "statuses": {
+        "all": "All statuses",
+        "active": "Active",
+        "banned": "Banned"
+      },
+      "customQuotaBadge": "Custom quota",
+      "activeSessions": "Active sessions",
+      "todaySessions": "Today's proxy sessions",
+      "quotaSummary": "Proxy {proxyMb} MB · Transfer {transferMb} MB · QUREO {qureo}/day",
+      "banReasonLabel": "Ban reason",
+      "banReasonPlaceholder": "Reason (optional)",
+      "makeAdmin": "Promote to Admin",
+      "makeUser": "Set as User",
+      "revokeSessions": "Revoke Sessions & Wisp",
+      "editQuota": "Edit Quota",
+      "ban": "Ban Now",
+      "unban": "Unban",
+      "saveQuota": "Save Quota",
+      "resetQuota": "Reset to Global",
+      "roleUpdated": "User role updated and recorded in the audit log.",
+      "sessionsRevoked": "All active sessions and Wisp tickets were revoked immediately.",
+      "userBanned": "User banned and live gateway connections terminated immediately.",
+      "userUnbanned": "User unbanned and synced with gateway.",
+      "quotaSaved": "Custom user quota saved.",
+      "quotaReset": "User quota reset to global defaults.",
+      "quotaFields": {
+        "dailyProxyMb": "Daily Proxy (MB)",
+        "maxTransferMb": "Max File Transfer (MB)",
+        "dailyQureoRequests": "QUREO Requests / Day",
+        "maxConcurrentWs": "Max Concurrent WS",
+        "maxConcurrentStreams": "Max Concurrent Streams"
+      }
+    },
+    "performance": {
+      "gatewayOnline": "Wisp Gateway Online",
+      "gatewayOffline": "Wisp Gateway Unreachable",
+      "autoRefreshOn": "Auto-refresh (5s): ON",
+      "autoRefreshOff": "Auto-refresh (5s)",
+      "refresh": "Refresh Now",
+      "offlineHeading": "Unable to reach apps/gateway",
+      "offlineDescription": "Ensure the gateway service is running and GATEWAY_INTERNAL_KEY matches to display live metrics.",
+      "platform": {
+        "totalUsers": "Total Users",
+        "activeSessions": "Active Sessions",
+        "bannedUsers": "Banned Accounts",
+        "activeErrors": "Active Errors"
+      },
+      "gateway": {
+        "activeConnections": "Active WebSockets",
+        "activeUsers": "{count} active users",
+        "revoked": "{count} revoked",
+        "streams": "Active Streams",
+        "streamsSummary": "Opened: {opened} · Blocked: {blocked}",
+        "memory": "Memory (RSS)",
+        "cpuAndLatency": "CPU & Response Latency",
+        "trafficHeading": "Traffic & Uptime",
+        "bytesIn": "Bytes In",
+        "bytesOut": "Bytes Out",
+        "uptime": "Uptime: {seconds}s",
+        "blockedDomainsSynced": "Synced blocked domains: {count}",
+        "blockedReasonsHeading": "Blocked Stream Reasons",
+        "noBlockedStreams": "No blocked streams since gateway boot."
+      }
+    },
+    "usage": {
+      "privacyBanner": "Aggregated counters from usage_daily_aggregates only — zero browsing URLs or page contents are stored.",
+      "rangeLabel": "Usage date range",
+      "daysOption": "Last {count}d",
+      "loading": "Loading usage statistics...",
+      "empty": "No usage aggregates recorded for this range.",
+      "kpis": {
+        "proxyMb": "Total Proxy Volume",
+        "proxySessions": "Proxy Sessions",
+        "transferRooms": "Transfer Rooms",
+        "qureoRequests": "QUREO Requests"
+      },
+      "charts": {
+        "proxySessions": "Daily Proxy Sessions",
+        "proxyVolume": "Daily Proxy Volume"
+      },
+      "units": {
+        "sessions": "sessions"
+      }
+    },
+    "errors": {
+      "searchPlaceholder": "Search by error code or sanitized message...",
+      "searchLabel": "Search errors",
+      "sourceFilterLabel": "Filter by source",
+      "sources": {
+        "all": "All sources",
+        "web": "Web App",
+        "gateway": "Gateway",
+        "auth": "Auth",
+        "policy": "Policy"
+      },
+      "purgeExpired": "Purge Expired",
+      "purgeAll": "Clear All",
+      "loading": "Loading error events...",
+      "empty": "No sanitized error events recorded.",
+      "expiredBadge": "Expired",
+      "lastSeen": "Last seen",
+      "deleteOne": "Delete error event",
+      "purgedExpired": "Expired error events purged.",
+      "purgedAll": "All error events cleared.",
+      "deletedOne": "Error event deleted.",
+      "purgeError": "Failed to purge error events."
+    },
+    "policies": {
+      "quotasHeading": "Global Default Usage Limits",
+      "quotasDescription": "Changes take effect immediately for all users without custom overrides, and the blocked domains list syncs live to apps/gateway.",
+      "customOverridesCount": "Custom user overrides: {count}",
+      "gatewaySyncedBadge": "Gateway Synced",
+      "gatewayOfflineBadge": "Saved to DB (Gateway Offline)",
+      "fields": {
+        "dailyProxyMb": "Daily Proxy Quota (MB)",
+        "maxTransferMb": "Max File Transfer Size (MB)",
+        "dailyQureoRequests": "Daily QUREO Request Limit",
+        "maxConcurrentWs": "Max Concurrent WS",
+        "maxConcurrentStreams": "Max Concurrent Streams"
+      },
+      "hints": {
+        "dailyProxyMb": "Per-user daily proxy transfer allowance in MB.",
+        "maxTransferMb": "Transfers larger than this cap are immediately rejected (413).",
+        "dailyQureoRequests": "Further requests beyond this daily quota are rejected (429).",
+        "maxConcurrentWs": "Concurrent open Wisp tunnels per user.",
+        "maxConcurrentStreams": "Concurrent multiplexed streams per user."
+      },
+      "blockedDomainsHeading": "Blocked Domains Denylist",
+      "blockedDomainsDescription": "Listed hostnames (and their subdomains) are blocked immediately on both the gateway and policy guards.",
+      "addDomainLabel": "Add domain to denylist",
+      "addDomain": "Add Domain",
+      "noBlockedDomains": "No blocked domains configured yet.",
+      "removeDomain": "Remove domain {domain}",
+      "reload": "Reload",
+      "saveAndSync": "Save & Sync Gateway",
+      "saving": "Saving...",
+      "savedAndSynced": "Policies saved and synced to gateway immediately.",
+      "savedGatewayPending": "Policies saved to database (gateway currently unreachable).",
+      "saveError": "Failed to save policies. Check your input values."
+    },
+    "audit": {
+      "description": "Immutable administrative audit log — zero passwords, tokens, or browsing URLs stored.",
+      "refresh": "Refresh Log",
+      "loading": "Loading audit log...",
+      "empty": "No administrative actions recorded yet."
+    }
+  },
+  "footer": {
+    "copyright": "Afaq Independent Platform — Licensed under GNU AGPL-3.0",
+    "privacyNote": "Local-first browser storage · No browsing content logged"
+  }
+}

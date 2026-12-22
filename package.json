@@ -1,0 +1,36 @@
+{
+  "name": "afaq-proxy-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Afaq — Integrated Secure Web Proxy Browser Platform",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @afaq/web dev",
+    "dev:gateway": "pnpm --filter @afaq/gateway dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "test:e2e": "playwright test",
+    "audit:deps": "pnpm audit --audit-level=high",
+    "check:prod-env": "node scripts/check-prod-config.mjs",
+    "db:migrate": "pnpm --filter @afaq/db build && node scripts/db-migrate.mjs",
+    "db:promote-admin": "pnpm --filter @afaq/db build && node scripts/promote-admin.mjs",
+    "generate:secrets": "node scripts/generate-secrets.mjs",
+    "start:local": "node scripts/start-local-demo.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.19.0",
+    "eslint": "^9.39.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.48.0",
+    "vitest": "^4.0.0"
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "metadata": {
+    "title": "أفق — منصة متصفح البروكسي المتكامل",
+    "description": "مساحة تصفح ويب آمنة، مستقلة، وثنائية اللغة مبنية بهندسة معيارية مفتوحة المصدر."
+  },
+  "brand": {
+    "name": "أفق",
+    "latin": "Afaq",
+    "tagline": "مساحة تصفح آمنة ومفتوحة المصدر"
+  },
+  "header": {
+    "phaseBadge": "المرحلة 7 · لوحة تحكم الإدارة",
+    "browserLink": "المتصفح",
+    "settingsLink": "الإعدادات",
+    "adminLink": "الإدارة",
+    "accountLink": "الحساب",
+    "switchLanguage": "التبديل إلى الإنجليزية",
+    "languageLabel": "English",
+    "themeLabel": "اختيار المظهر",
+    "themeLight": "فاتح",
+    "themeDark": "داكن",
+    "themeSystem": "النظام"
+  },
+  "auth": {
+    "backHome": "العودة إلى الرئيسية",
+    "securityBadge": "جلسات محمية · HttpOnly + RBAC",
+    "signInHeading": "تسجيل الدخول إلى أفق",
+    "signUpHeading": "إنشاء حساب جديد",
+    "sessionHeading": "الجلسة النشطة",
+    "subtitle": "المصادقة إلزامية لمنع استغلال البوابة كبروكسي مفتوح وحماية حصص المستخدمين.",
+    "loadingSession": "جاري التحقق من الجلسة...",
+    "modeLabel": "وضع المصادقة",
+    "roleLabel": "الصلاحية",
+    "openBrowser": "فتح المتصفح",
+    "openAdmin": "لوحة الإدارة",
+    "signOut": "تسجيل الخروج",
+    "submitting": "جاري المعالجة...",
+    "submitSignIn": "تسجيل الدخول",
+    "submitSignUp": "إنشاء الحساب",
+    "passwordHint": "كلمة مرور من 5 أرقام (مثل 55001) أو أكثر — تُجزّأ بأمان ولا تُسجَّل مطلقاً.",
+    "tabs": {
+      "signIn": "دخول",
+      "signUp": "حساب جديد"
+    },
+    "fields": {
+      "name": "الاسم الكامل",
+      "email": "اسم المستخدم (5 أرقام) أو البريد الإلكتروني",
+      "password": "كلمة المرور"
+    },
+    "placeholders": {
+      "name": "أحمد محمد",
+      "email": "10001",
+      "password": "•••••"
+    },
+    "status": {
+      "signedIn": "تم تسجيل الدخول بنجاح.",
+      "signedUp": "تم إنشاء الحساب وتفعيل الجلسة بنجاح.",
+      "signedOut": "تم إنهاء الجلسة بنجاح."
+    },
+    "errors": {
+      "invalidIdentifier": "يرجى إدخال اسم مستخدم من 5 أرقام (مثل 10001) أو بريد إلكتروني صحيح.",
+      "passwordTooShort": "يجب أن تتكون كلمة المرور من 5 أرقام أو محارف على الأقل.",
+      "captchaRequired": "يرجى إكمال التحقق الأمني أولاً.",
+      "invalidCredentials": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+      "rateLimited": "تجاوزت عدد المحاولات المسموح به. يرجى الانتظار دقيقة ثم المحاولة مجدداً.",
+      "generic": "تعذر إتمام الطلب حالياً. تحقق من البيانات وحاول مجدداً."
+    }
+  },
+  "hero": {
+    "eyebrow": "أساس معماري آمن ومستقل",
+    "title": "منصة تصفح بروكسي مصممة للأمان والسرعة والتعلم.",
+    "subtitle": "تم تأسيس الهيكل المعياري ونظام التصميم المستقل بدعم كامل للعربية (RTL) والإنجليزية (LTR)، وخطوط مستضافة محلياً متوافقة مع عزل المتصفح COOP/COEP، وبوابة خادم محصّنة جاهزة للمراحل القادمة.",
+    "metrics": {
+      "architectureLabel": "البنية البرمجية",
+      "architectureValue": "pnpm Monorepo · 4 حزم",
+      "fontsLabel": "الخطوط والأصول",
+      "fontsValue": "محلية 100% · COEP Ready",
+      "licenseLabel": "الترخيص المفتوح",
+      "licenseValue": "GNU AGPL-3.0"
+    }
+  },
+  "explorer": {
+    "heading": "خريطة الوحدات البرمجية",
+    "subheading": "تُبنى كل وحدة وتُختبر بشكل مستقل وفق بوابة تحقق صارمة قبل الانتقال لما بعدها.",
+    "searchPlaceholder": "ابحث داخل وحدات المنصة...",
+    "searchLabel": "تصفية الوحدات بالاسم أو الوصف",
+    "emptyState": "لا توجد وحدات مطابقة لعبارة البحث الحالية.",
+    "resetFilter": "إعادة ضبط التصفية",
+    "filters": {
+      "all": "الكل",
+      "core": "الأساسية",
+      "connectivity": "الاتصال والنقل",
+      "learning": "التعليم",
+      "security": "الأمان والإدارة"
+    },
+    "phasePrefix": "المرحلة",
+    "statusPlanned": "مخطط ومهيأ",
+    "statusActive": "مُفعّل ومُختبر",
+    "statusV2": "مخطط للنسخة الثانية (v2)"
+  },
+  "modules": {
+    "browser": {
+      "title": "متصفح البروكسي الذكي",
+      "description": "شريط عناوين ذكي، محركات بحث متعددة، تبويبات معزولة، مفضلة محلية في IndexedDB، استعادة جلسات، ومدير تنزيلات متوافق مع Scramjet v2."
+    },
+    "quickAccess": {
+      "title": "الوصول السريع",
+      "description": "وصول سريع إلى YouTube وTikTok والمواقع التعليمية مع إدارة كاملة للاختصارات المخصصة دون تسريب عناوين أو فيض نصي."
+    },
+    "fileTransfer": {
+      "title": "نقل الملفات بين الأجهزة",
+      "description": "مشاركة مباشرة مشفّرة عبر WebRTC DataChannel برموز مؤقتة ورمز QR، حماية إضافية، حدود حجم صارمة، وإلغاء فوري."
+    },
+    "qureoAssistant": {
+      "title": "مساعد QUREO التعليمي",
+      "description": "مساعد برمجي مدمج بجانب المتصفح لشرح الأكواد، اكتشاف الأخطاء نحوياً ومنطقياً، وتقديم تلميحات تعليمية متدرجة."
+    },
+    "settings": {
+      "title": "الإعدادات والخصوصية",
+      "description": "محرك البحث الافتراضي، التحكم في استعادة التبويبات، مسح فعلي لبيانات التصفح والذاكرة، وتخصيص المظهر واللغة."
+    },
+    "adminDashboard": {
+      "title": "لوحة تحكم الإدارة",
+      "description": "إدارة المستخدمين بصلاحيات RBAC، مراقبة الأداء الحي، إحصائيات استخدام مجمّعة دون تجسس، مراقبة الأخطاء، وحدود الاستخدام."
+    }
+  },
+  "standards": {
+    "heading": "معايير المرحلة 0 المُفعّلة فعلياً",
+    "items": {
+      "coep": {
+        "title": "عزل المتصفح والخطوط المحلية",
+        "description": "ترويسات COOP/COEP مفعّلة وجميع الخطوط والأيقونات مدمجة محلياً لضمان جاهزية SharedArrayBuffer وWebAssembly."
+      },
+      "zeroPii": {
+        "title": "سجلات خالية من البيانات الحساسة",
+        "description": "بوابة apps/gateway مهيأة بمرشّح Pino Redaction يحجب كلمات المرور والرموز وروابط التصفح تلقائياً."
+      },
+      "failClosed": {
+        "title": "إغلاق افتراضي لنقاط WebSocket",
+        "description": "البوابة ترفض أي ترقية WebSocket من مصدر غير مصرح به أو مسار غير معرف قبل تفعيل نفق Wisp في المرحلة 2."
+      },
+      "bilingual": {
+        "title": "تجربة ثنائية اللغة بدون فيض نصي",
+        "description": "توجيه تلقائي RTL/LTR، وتصميم بطاقات منضبطة الحدود مُختبرة آلياً عبر Playwright على الهاتف وسطح المكتب."
+      }
+    }
+  },
+  "browser": {
+    "newTab": "تبويب جديد",
+    "tabsLabel": "التبويبات المفتوحة",
+    "closeTab": "إغلاق التبويب",
+    "nav": {
+      "back": "رجوع",
+      "forward": "تقدم",
+      "reload": "إعادة تحميل",
+      "home": "الرئيسية",
+      "settings": "الإعدادات",
+      "fullscreen": "ملء الشاشة"
+    },
+    "omnibox": {
+      "label": "شريط العناوين والبحث الذكي",
+      "placeholder": "أدخل رابط موقع أو عبارة بحث...",
+      "searchEngine": "اختيار محرك البحث",
+      "go": "انتقال",
+      "blockedScheme": "تم حظر المخطط غير الآمن ({scheme}:) لحماية الجلسة."
+    },
+    "engine": {
+      "idle": "جاهز للبدء",
+      "registering_sw": "تسجيل Service Worker...",
+      "authenticating": "التحقق من الجلسة...",
+      "loading_engine": "تحميل Scramjet WASM...",
+      "ready": "متصل بأمان",
+      "authRequired": "سجّل الدخول لتشغيل البروكسي",
+      "retry": "إعادة المحاولة",
+      "transportLabel": "ناقل البروكسي"
+    },
+    "newTabPage": {
+      "badge": "Scramjet v2 · TLS مشفّر داخل المتصفح",
+      "heading": "ابدأ التصفح الآمن عبر أفق",
+      "subtitle": "أدخل رابطاً أو عبارة بحث في الشريط العلوي. تُحفظ التبويبات والمفضلة محلياً في IndexedDB فقط.",
+      "signInTitle": "المصادقة مطلوبة لتفعيل نفق البروكسي",
+      "signInDescription": "لحماية الخادم من الاستغلال كبروكسي مفتوح، يرجى تسجيل الدخول للحصول على تذكرة اتصال مؤقتة وموقّعة.",
+      "signInCta": "الانتقال لتسجيل الدخول",
+      "savedBookmarks": "المفضلة المحفوظة محلياً",
+      "limitationsTitle": "شفافية قدرات المحرك",
+      "limitationsBody": "تُعترض التنزيلات عبر Service Worker مع حد أقصى لحماية ذاكرة المتصفح. المحتوى المحمي بـ DRM (Widevine) غير مدعوم داخل بروكسي الويب، وقد تفرض بعض المنصات تحققاً إضافياً حسب سمعة عنوان الخادم."
+    },
+    "bookmarks": {
+      "title": "المفضلة",
+      "close": "إغلاق المفضلة",
+      "addStar": "إضافة إلى المفضلة",
+      "removeStar": "إزالة من المفضلة",
+      "addHeading": "إضافة مفضلة جديدة",
+      "editHeading": "تعديل المفضلة",
+      "useCurrentTab": "استخدام التبويب الحالي",
+      "titlePlaceholder": "عنوان الموقع",
+      "folderLabel": "المجلد",
+      "defaultFolder": "عام",
+      "allFolders": "الكل",
+      "add": "إضافة",
+      "update": "حفظ",
+      "cancelEdit": "إلغاء التعديل",
+      "newFolderPlaceholder": "اسم مجلد جديد...",
+      "createFolder": "إنشاء مجلد",
+      "renameFolder": "إعادة تسمية المجلد",
+      "deleteFolder": "حذف المجلد",
+      "searchPlaceholder": "بحث في المفضلة...",
+      "export": "تصدير JSON",
+      "import": "استيراد JSON",
+      "saved": "تم حفظ المفضلة محلياً.",
+      "exported": "تم تصدير ملف المفضلة بنجاح.",
+      "imported": "تم استيراد {count} عنصر بنجاح.",
+      "importError": "ملف JSON غير صالح أو يحتوي على روابط غير آمنة.",
+      "unsafeUrl": "يُسمح فقط بروابط http:// أو https:// الآمنة.",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "empty": "لا توجد عناصر محفوظة في المفضلة بعد."
+    },
+    "downloads": {
+      "title": "التنزيلات",
+      "close": "إغلاق التنزيلات",
+      "clear": "مسح سجل التنزيلات",
+      "capabilitiesHeading": "قدرات التنزيل الآمن",
+      "capabilitiesNote": "يتم فحص الملفات وتنزيلها بالتدفق عبر Service Worker بحد أقصى {maxMb} MB مع تعقيم أسماء الملفات. المحتوى المحمي بـ DRM غير مدعوم.",
+      "empty": "لم يتم تنزيل أي ملفات بعد.",
+      "status": {
+        "completed": "مكتمل",
+        "blockedSize": "تجاوز الحد",
+        "failed": "فشل"
+      }
+    }
+  },
+  "quickAccess": {
+    "heading": "الوصول السريع",
+    "searchLabel": "البحث من التبويب الجديد",
+    "searchPlaceholder": "ابحث عبر {engine} أو أدخل رابط موقع...",
+    "searchSubmit": "بحث",
+    "manage": "تعديل وترتيب",
+    "doneManaging": "إنهاء التعديل",
+    "addShortcut": "إضافة اختصار",
+    "resetDefaults": "استعادة الافتراضي",
+    "categoriesLabel": "تصنيفات الوصول السريع",
+    "categories": {
+      "all": "الكل",
+      "media": "وسائط",
+      "education": "تعليمية",
+      "custom": "مخصصة"
+    },
+    "addShortcutTitle": "إضافة اختصار مخصص",
+    "editShortcutTitle": "تعديل الاختصار",
+    "fields": {
+      "title": "الاسم",
+      "subtitle": "الوصف المختصر",
+      "url": "الرابط",
+      "category": "التصنيف"
+    },
+    "placeholders": {
+      "title": "منصة تعليمية",
+      "subtitle": "دروس وملخصات يومية"
+    },
+    "createShortcut": "حفظ الاختصار",
+    "saveChanges": "تحديث الاختصار",
+    "cancel": "إلغاء",
+    "moveEarlier": "نقل للأمام",
+    "moveLater": "نقل للخلف",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "titleRequired": "يرجى إدخال اسم الاختصار.",
+    "unsafeUrl": "يُسمح فقط بروابط http:// أو https:// الآمنة.",
+    "empty": "لا توجد اختصارات في هذا التصنيف حالياً."
+  },
+  "settings": {
+    "backToBrowser": "العودة إلى المتصفح",
+    "title": "الإعدادات والخصوصية",
+    "subtitle": "تُحفظ جميع تفضيلاتك محلياً على جهازك وتُطبَّق فوراً على سلوك المتصفح الفعلي.",
+    "saved": "تم الحفظ",
+    "search": {
+      "heading": "محرك البحث واستعادة التبويبات",
+      "restoreTabsLabel": "استعادة التبويبات عند فتح التطبيق",
+      "restoreTabsDesc": "عند التعطيل، تُمسح الجلسة المحفوظة ويبدأ المتصفح بتبويب جديد نظيف في كل مرة.",
+      "clearOnExitLabel": "مسح التبويبات تلقائياً عند إغلاق الصفحة",
+      "clearOnExitDesc": "يحذف سجل التبويبات المفتوحة فور مغادرة الصفحة أو إغلاق التبويب."
+    },
+    "privacy": {
+      "heading": "الخصوصية ومحرك البروكسي",
+      "blockTrackersLabel": "حجب المتتبعات والإعلانات التتبعية",
+      "blockTrackersDesc": "يعترض ويمنع طلبات نطاقات التحليل والتتبع المعروفة داخل Scramjet قبل مغادرتها الجهاز.",
+      "stripRefererLabel": "إزالة ترويسة Referer",
+      "stripRefererDesc": "يحذف عنوان الصفحة السابقة من الطلبات الصادرة لمنع المواقع من تتبع مسار تصفحك.",
+      "transportLabel": "ناقل التشفير (WASM Transport)",
+      "transportDesc": "libcurl موصى به لأعلى توافق HTTP/2، وepoxy خيار Rust خفيف بديل.",
+      "maxDownloadLabel": "الحد الأقصى للتنزيل",
+      "maxDownloadDesc": "يحمي ذاكرة التابلت والمتصفح من استهلاك مفرط أثناء تنزيل الملفات عبر Service Worker."
+    },
+    "wipe": {
+      "heading": "مسح بيانات التصفح",
+      "description": "يمسح فعلياً مخازن IndexedDB وذاكرة CacheStorage وقاعدة ملفات تعريف ارتباط Scramjet على هذا الجهاز.",
+      "targets": {
+        "cacheStorage": "ذاكرة التخزين المؤقت (CacheStorage)",
+        "proxyCookiesAndStorage": "كوكيز وتخزين البروكسي (__scramjet_controller)",
+        "sessionTabs": "التبويبات المفتوحة واستعادة الجلسة",
+        "bookmarks": "المفضلة والمجلدات",
+        "downloads": "سجل التنزيلات",
+        "shortcuts": "اختصارات الوصول السريع المخصصة",
+        "preferences": "إعادة ضبط التفضيلات والمظهر"
+      },
+      "clearSelected": "مسح البيانات المحددة",
+      "clearAll": "مسح شامل فوري",
+      "completedHeading": "تم مسح البيانات بنجاح",
+      "completedSummary": "تم حذف {caches} مخزن CacheStorage وتفريغ {stores} مخزن IndexedDB فعلياً."
+    },
+    "appearance": {
+      "heading": "المظهر واللغة والتوافق مع الشاشة",
+      "themeLabel": "السمة",
+      "themes": {
+        "light": "فاتح",
+        "dark": "داكن",
+        "system": "النظام"
+      },
+      "accentLabel": "لون التمييز",
+      "accents": {
+        "emerald": "زمردي",
+        "ocean": "محيطي",
+        "amber": "كهرماني",
+        "violet": "بنفسجي"
+      },
+      "fontScaleLabel": "حجم الخط (مثالي للتابلت)",
+      "fontScales": {
+        "sm": "صغير",
+        "md": "متوسط",
+        "lg": "كبير"
+      },
+      "densityAndLangLabel": "كثافة اللمس واللغة",
+      "densities": {
+        "comfortable": "مريح للمس",
+        "compact": "مضغوط"
+      },
+      "switchLanguage": "التبديل إلى English"
+    }
+  },
+  "admin": {
+    "rbacBadge": "لوحة محمية بـ RBAC · للمشرفين فقط",
+    "title": "لوحة تحكم الإدارة",
+    "subtitle": "إدارة المستخدمين، مراقبة الأداء الحي للبوابة، إحصائيات الاستخدام المجمّعة، مراقبة الأخطاء، وحدود السياسات.",
+    "dismissNotice": "إغلاق الإشعار",
+    "tabsLabel": "أقسام لوحة تحكم الإدارة",
+    "tabs": {
+      "users": "المستخدمون",
+      "performance": "الأداء الحي",
+      "usage": "الإحصائيات",
+      "errors": "الأخطاء",
+      "policies": "الحدود والسياسات",
+      "audit": "سجل التدقيق"
+    },
+    "guard": {
+      "authRequiredTitle": "تسجيل الدخول مطلوب",
+      "authRequiredDescription": "يجب تسجيل الدخول بحساب مشرف للوصول إلى لوحة تحكم الإدارة.",
+      "forbiddenTitle": "غير مصرح بالوصول (403)",
+      "forbiddenDescription": "هذه اللوحة مخصصة لحسابات المشرفين (Admin) فقط. تم رفض الوصول لحماية أمان المنصة.",
+      "unconfiguredTitle": "خدمة المصادقة غير مهيأة",
+      "unconfiguredDescription": "يرجى تهيئة متغيرات قاعدة البيانات ومفتاح الجلسات قبل فتح لوحة الإدارة.",
+      "signInCta": "الانتقال لتسجيل الدخول",
+      "backBrowserCta": "العودة إلى المتصفح"
+    },
+    "users": {
+      "searchPlaceholder": "ابحث بكود المستخدم أو البريد أو الاسم...",
+      "searchLabel": "البحث في المستخدمين",
+      "roleFilterLabel": "تصفية حسب الدور",
+      "statusFilterLabel": "تصفية حسب الحالة",
+      "refresh": "تحديث",
+      "loading": "جاري تحميل قائمة المستخدمين...",
+      "empty": "لا يوجد مستخدمون مطابقون للبحث الحالي.",
+      "loadError": "تعذر تحميل قائمة المستخدمين.",
+      "actionError": "تعذر تنفيذ الإجراء الإداري.",
+      "roles": {
+        "all": "كل الأدوار",
+        "user": "مستخدم",
+        "admin": "مشرف"
+      },
+      "statuses": {
+        "all": "كل الحالات",
+        "active": "نشط",
+        "banned": "محظور"
+      },
+      "customQuotaBadge": "حصة مخصصة",
+      "activeSessions": "الجلسات النشطة",
+      "todaySessions": "جلسات البروكسي اليوم",
+      "quotaSummary": "البروكسي {proxyMb} MB · النقل {transferMb} MB · QUREO {qureo}/يوم",
+      "banReasonLabel": "سبب الحظر",
+      "banReasonPlaceholder": "سبب الحظر (اختياري)",
+      "makeAdmin": "ترقية لمشرف",
+      "makeUser": "تحويل لمستخدم",
+      "revokeSessions": "إبطال الجلسات وWisp",
+      "editQuota": "تعديل الحصة",
+      "ban": "حظر فوري",
+      "unban": "رفع الحظر",
+      "saveQuota": "حفظ الحصة",
+      "resetQuota": "استعادة الافتراضي",
+      "roleUpdated": "تم تحديث صلاحية المستخدم وتسجيلها في سجل التدقيق.",
+      "sessionsRevoked": "تم إنهاء جميع جلسات المستخدم وتذاكر Wisp فوراً.",
+      "userBanned": "تم حظر المستخدم وقطع اتصالاته الحية على البوابة فوراً.",
+      "userUnbanned": "تم رفع الحظر عن المستخدم ومزامنة البوابة.",
+      "quotaSaved": "تم حفظ الحصة المخصصة للمستخدم.",
+      "quotaReset": "تمت استعادة حدود المستخدم للافتراضي العام.",
+      "quotaFields": {
+        "dailyProxyMb": "البروكسي اليومي (MB)",
+        "maxTransferMb": "الحد الأقصى للملف (MB)",
+        "dailyQureoRequests": "طلبات QUREO / يوم",
+        "maxConcurrentWs": "اتصالات WS المتزامنة",
+        "maxConcurrentStreams": "التدفقات المتزامنة"
+      }
+    },
+    "performance": {
+      "gatewayOnline": "بوابة Wisp متصلة",
+      "gatewayOffline": "بوابة Wisp غير متاحة",
+      "autoRefreshOn": "تحديث تلقائي (5ث): مفعّل",
+      "autoRefreshOff": "تحديث تلقائي (5ث)",
+      "refresh": "تحديث الآن",
+      "offlineHeading": "تعذر الاتصال ببوابة apps/gateway",
+      "offlineDescription": "تأكد من تشغيل خادم البوابة وتطابق GATEWAY_INTERNAL_KEY لعرض مقاييس الأداء الحي.",
+      "platform": {
+        "totalUsers": "إجمالي المستخدمين",
+        "activeSessions": "الجلسات النشطة",
+        "bannedUsers": "الحسابات المحظورة",
+        "activeErrors": "الأخطاء النشطة"
+      },
+      "gateway": {
+        "activeConnections": "اتصالات WebSocket النشطة",
+        "activeUsers": "{count} مستخدم نشط",
+        "revoked": "{count} مُبطل",
+        "streams": "التدفقات النشطة",
+        "streamsSummary": "مفتوحة: {opened} · محجوبة: {blocked}",
+        "memory": "استهلاك الذاكرة (RSS)",
+        "cpuAndLatency": "المعالج وزمن الاستجابة",
+        "trafficHeading": "حركة البيانات ووقت التشغيل",
+        "bytesIn": "البيانات الواردة",
+        "bytesOut": "البيانات الصادرة",
+        "uptime": "مدة التشغيل: {seconds} ثانية",
+        "blockedDomainsSynced": "النطاقات المحظورة المتزامنة: {count}",
+        "blockedReasonsHeading": "أسباب حظر التدفقات",
+        "noBlockedStreams": "لا توجد تدفقات محجوبة منذ تشغيل البوابة."
+      }
+    },
+    "usage": {
+      "privacyBanner": "إحصائيات مجمّعة فقط من usage_daily_aggregates — لا تُخزَّن أي روابط أو محتوى تصفح.",
+      "rangeLabel": "نطاق الإحصائيات",
+      "daysOption": "آخر {count} يوم",
+      "loading": "جاري تحميل الإحصائيات...",
+      "empty": "لا توجد بيانات استخدام مسجّلة في هذه الفترة.",
+      "kpis": {
+        "proxyMb": "إجمالي حجم البروكسي",
+        "proxySessions": "جلسات البروكسي",
+        "transferRooms": "غرف نقل الملفات",
+        "qureoRequests": "طلبات QUREO"
+      },
+      "charts": {
+        "proxySessions": "جلسات البروكسي اليومية",
+        "proxyVolume": "حجم بيانات البروكسي اليومي"
+      },
+      "units": {
+        "sessions": "جلسة"
+      }
+    },
+    "errors": {
+      "searchPlaceholder": "ابحث برمز الخطأ أو الرسالة المعقّمة...",
+      "searchLabel": "البحث في الأخطاء",
+      "sourceFilterLabel": "تصفية حسب المصدر",
+      "sources": {
+        "all": "كل المصادر",
+        "web": "تطبيق الويب",
+        "gateway": "البوابة",
+        "auth": "المصادقة",
+        "policy": "السياسات"
+      },
+      "purgeExpired": "تطهير المنتهية",
+      "purgeAll": "مسح الكل",
+      "loading": "جاري تحميل سجل الأخطاء...",
+      "empty": "سجل الأخطاء نظيف حالياً.",
+      "expiredBadge": "منتهي الصلاحية",
+      "lastSeen": "آخر ظهور",
+      "deleteOne": "حذف هذا الخطأ",
+      "purgedExpired": "تم تطهير الأخطاء المنتهية الصلاحية.",
+      "purgedAll": "تم مسح جميع الأخطاء المسجلة.",
+      "deletedOne": "تم حذف حدث الخطأ.",
+      "purgeError": "تعذر تطهير سجل الأخطاء."
+    },
+    "policies": {
+      "quotasHeading": "حدود الاستخدام العامة الافتراضية",
+      "quotasDescription": "تنعكس هذه الحدود فوراً على جميع المستخدمين (ما لم تُعيَّن لهم حصة مخصصة)، وتُزامَن قائمة حظر النطاقات مباشرة مع apps/gateway.",
+      "customOverridesCount": "حصص فردية مخصصة: {count}",
+      "gatewaySyncedBadge": "تمت مزامنة البوابة",
+      "gatewayOfflineBadge": "حُفظت في القاعدة (البوابة غير متصلة)",
+      "fields": {
+        "dailyProxyMb": "حصة البروكسي اليومية (MB)",
+        "maxTransferMb": "الحد الأقصى لحجم نقل الملف (MB)",
+        "dailyQureoRequests": "حد طلبات QUREO اليومي",
+        "maxConcurrentWs": "أقصى اتصالات WS متزامنة",
+        "maxConcurrentStreams": "أقصى تدفقات متزامنة"
+      },
+      "hints": {
+        "dailyProxyMb": "الحد اليومي لكل مستخدم بالميجابايت.",
+        "maxTransferMb": "يُرفض أي ملف يتجاوز هذا الحجم فوراً (413).",
+        "dailyQureoRequests": "يُرفض أي طلب إضافي بعد استنفاد الحد (429).",
+        "maxConcurrentWs": "عدد اتصالات Wisp المفتوحة في نفس اللحظة.",
+        "maxConcurrentStreams": "عدد التدفقات المتزامنة عبر البوابة."
+      },
+      "blockedDomainsHeading": "قائمة حظر النطاقات (Denylist)",
+      "blockedDomainsDescription": "يُحظر كل نطاق مُدرج هنا (وجميع نطاقاته الفرعية) فورياً على مستوى البوابة وسياسات التوجيه.",
+      "addDomainLabel": "إضافة نطاق للحظر",
+      "addDomain": "إضافة نطاق",
+      "noBlockedDomains": "لا توجد نطاقات محظورة حالياً.",
+      "removeDomain": "إزالة النطاق {domain}",
+      "reload": "إعادة تحميل",
+      "saveAndSync": "حفظ ومزامنة البوابة",
+      "saving": "جاري الحفظ...",
+      "savedAndSynced": "تم حفظ السياسات ومزامنة البوابة فوراً.",
+      "savedGatewayPending": "تم حفظ السياسات في قاعدة البيانات (تعذر الوصول للبوابة حالياً).",
+      "saveError": "تعذر حفظ السياسات. تحقق من القيم المدخلة."
+    },
+    "audit": {
+      "description": "سجل تدقيق غير قابل للتعديل لجميع الإجراءات الإدارية بدون تسجيل كلمات مرور أو روابط تصفح.",
+      "refresh": "تحديث السجل",
+      "loading": "جاري تحميل سجل التدقيق...",
+      "empty": "لا توجد عمليات إدارية مسجّلة بعد."
+    }
+  },
+  "footer": {
+    "copyright": "منصة أفق المستقلة — مرخّصة بموجب GNU AGPL-3.0",
+    "privacyNote": "البيانات المحلية محفوظة داخل المتصفح · لا تسجيل لمحتوى التصفح"
+  }
+}

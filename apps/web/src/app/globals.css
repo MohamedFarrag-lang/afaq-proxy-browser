@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #f4f7f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef3f5;
+  --fg-primary: #0d171c;
+  --fg-secondary: #394b54;
+  --fg-muted: #5a6f7a;
+  --border-subtle: #d8e2e7;
+  --border-strong: #b8c8d0;
+  --accent-primary: #0d7a6c;
+  --accent-hover: #0a6358;
+  --accent-soft: #e2f5f1;
+  --accent-fg: #ffffff;
+  --amber-soft: #fef3c7;
+  --amber-fg: #92400e;
+  --ring-focus: #0f9b88;
+}
+
+.dark {
+  --bg-canvas: #090e13;
+  --bg-surface: #101720;
+  --bg-elevated: #16202c;
+  --fg-primary: #edf3f7;
+  --fg-secondary: #b1c0cc;
+  --fg-muted: #7f93a3;
+  --border-subtle: #1f2d3b;
+  --border-strong: #2d4054;
+  --accent-primary: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --accent-soft: #0f2f2e;
+  --accent-fg: #041614;
+  --amber-soft: #2e2411;
+  --amber-fg: #fbbf24;
+  --ring-focus: #2dd4bf;
+}
+
+/* Live Appearance Accent Presets */
+:root[data-accent="ocean"] {
+  --accent-primary: #0369a1;
+  --accent-hover: #075985;
+  --accent-soft: #e0f2fe;
+  --accent-fg: #ffffff;
+  --ring-focus: #0284c7;
+}
+
+.dark[data-accent="ocean"] {
+  --accent-primary: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-soft: #0c2a3e;
+  --accent-fg: #041624;
+  --ring-focus: #38bdf8;
+}
+
+:root[data-accent="amber"] {
+  --accent-primary: #b45309;
+  --accent-hover: #92400e;
+  --accent-soft: #fef3c7;
+  --accent-fg: #ffffff;
+  --ring-focus: #d97706;
+}
+
+.dark[data-accent="amber"] {
+  --accent-primary: #f59e0b;
+  --accent-hover: #fbbf24;
+  --accent-soft: #2e220b;
+  --accent-fg: #1c1202;
+  --ring-focus: #fbbf24;
+}
+
+:root[data-accent="violet"] {
+  --accent-primary: #6d28d9;
+  --accent-hover: #5b21b6;
+  --accent-soft: #ede9fe;
+  --accent-fg: #ffffff;
+  --ring-focus: #7c3aed;
+}
+
+.dark[data-accent="violet"] {
+  --accent-primary: #a78bfa;
+  --accent-hover: #c4b5fd;
+  --accent-soft: #221738;
+  --accent-fg: #130824;
+  --ring-focus: #a78bfa;
+}
+
+/* Font Scale Presets (tuned for Galaxy Tab A11 readability) */
+html[data-font-scale="sm"] {
+  font-size: 14px;
+}
+
+html[data-font-scale="md"] {
+  font-size: 16px;
+}
+
+html[data-font-scale="lg"] {
+  font-size: 18px;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--fg-primary);
+    color-scheme: light;
+    overflow-x: clip;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--bg-canvas);
+    color: var(--fg-primary);
+    overflow-x: clip;
+    overscroll-behavior-y: contain;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="ar"] body {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  html[lang="en"] body {
+    font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  }
+
+  code,
+  pre,
+  kbd,
+  .font-mono-code {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}

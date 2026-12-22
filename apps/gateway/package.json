@@ -1,0 +1,26 @@
+{
+  "name": "@afaq/gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@afaq/shared": "workspace:*",
+    "@mercuryworkshop/wisp-js": "^0.5.4",
+    "fastify": "^5.7.0",
+    "pino": "^9.14.0",
+    "ws": "^8.18.3",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.21.0"
+  }
+}
